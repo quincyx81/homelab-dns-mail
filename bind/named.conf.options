@@ -1,0 +1,17 @@
+options {
+    directory "/var/cache/bind";
+
+    // Listen only on the public IPv4 address
+    listen-on { 203.0.113.81; };
+    listen-on-v6 { none; };
+
+    // Authoritative only
+    recursion no;
+    allow-recursion { none; };
+    allow-query-cache { none; };
+
+    // No zone copies until we add a secondary
+    allow-transfer { none; };
+
+    version "not disclosed";
+};

@@ -1,0 +1,25 @@
+$TTL 300
+@       IN  SOA ns1.quincyx81.dev. hostmaster.quincyx81.dev. (
+            2026112804  ; serial
+            3600        ; refresh
+            900         ; retry
+            1209600     ; expire
+            300 )       ; negative cache TTL
+
+@       IN  NS  ns1.quincyx81.dev.
+@       IN  NS  ns2.quincyx81.dev.
+
+ns1     IN  A   203.0.113.81
+ns2     IN  A   203.0.113.81
+@       IN  A   203.0.113.81
+www     IN  A   203.0.113.81
+
+@	IN  MX   10  mail.quincyx81.dev.
+mail 	IN  A	     203.0.113.81
+
+@ 	IN  TXT  "v=spf1 ip4:203.0.113.81 -all"
+mail._domainkey	IN	TXT	( "v=DKIM1; h=sha256; k=rsa; "
+	  "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxqPNSFUW8wFlCznLvKrY2mbuVmCEvBrxa9wotY8kJDQZ4Flp0yE4f302DvpUx5Gt5/SGluV2tAIOsvXni0V+vamR39R4+BwhhgfWW2prMaokVUbAt6ztfueqxPtqfxUs8oLO8z13lR8bL4+1clOYwH0XGphle+vZo0e7SwUsXnf2+8JfMWo0SZkMtPLKuuVC76Dr4t6j7F7HH9"
+	  "uymBRLQSYvWuzUFf9iADbNXdOSl1XkMeKkF+Ne/P8lkgnwb99VtTjd3dn7rk9zdTQT3cTigs5jPKnN19vj2cVXbnZu+0hdqjIGX/syPgUPUtcg/WxbOFm3QKPYa4UznmegJcOiqwIDAQAB" )  ; ----- DKIM key mail for quincyx81.dev
+
+_dmarc  IN  TXT  "v=DMARC1; p=none; rua=mailto:admin@quincyx81.dev"

@@ -1,0 +1,9 @@
+//
+// Do any local configuration here
+//
+
+
+zone "quincyx81.dev" {
+    type primary;
+    file "/etc/bind/zones/db.quincyx81.dev";
+};

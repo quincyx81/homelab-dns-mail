@@ -1,0 +1,8 @@
+# See man 5 aliases for format
+# postmaster:    root
+serhii: quincy
+admin: quincy
+postmaster: quincy
+alerts: quincy
+root: quincy
+personal: quincy
